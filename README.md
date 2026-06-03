@@ -1,5 +1,4 @@
-# RIA-Valuation-Calculator-
-RIA Valuation Calucator and Deal Structure 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
